@@ -1,0 +1,12 @@
+.venv/
+.vscode/
+data/
+reports/BI/
+reports/*.xlsx
+reports/*.pbix
+reports/*.ndjson
+reports/*.json
+reports/*.txt
+scripts/local.mjs
+docs/进度.md
+__pycache__/
